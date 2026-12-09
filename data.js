@@ -1,6 +1,6 @@
 /* 由 render_dashboard.py 自动生成，勿手改 */
 window.AQI_DATA = {
- "generated": "2026-12-09 02:11",
+ "generated": "2026-12-09 13:40",
  "sources": [
   "cnEMC城市日报(官方)",
   "https://www.aqistudy.cn/historydata/daydata.php?city=北京&month=202609",
@@ -5223,7 +5223,7 @@ window.AQI_DATA = {
    "weather": "晴",
    "wind": "东北风3-4级转微风",
    "uv": 2.5,
-   "src": "中国天气网(CMA官方)；天气/风况:ERA5再分析(Open-Meteo)"
+   "src": "中国天气网(CMA官方)；降水/天气/风况:ERA5再分析(Open-Meteo)"
   },
   {
    "date": "2026-12-03",
@@ -5235,7 +5235,7 @@ window.AQI_DATA = {
    "weather": "雾转多云",
    "wind": "北风3-4级转微风",
    "uv": 3.2,
-   "src": "中国天气网(CMA官方)；天气/风况:ERA5再分析(Open-Meteo)"
+   "src": "中国天气网(CMA官方)；降水/天气/风况:ERA5再分析(Open-Meteo)"
   },
   {
    "date": "2026-12-04",
@@ -5343,7 +5343,7 @@ window.AQI_DATA = {
    "weather": "阴转多云",
    "wind": "东北风3-4级转微风",
    "uv": null,
-   "src": "中国天气网(CMA官方)；降水:ERA5再分析(Open-Meteo)"
+   "src": "中国天气网(CMA官方)；天气/风况:ERA5再分析(Open-Meteo)"
   },
   {
    "date": "2026-12-08",
@@ -5351,11 +5351,11 @@ window.AQI_DATA = {
    "tmax": 11.0,
    "tmin": 3.0,
    "rhmin": 27.0,
-   "rain": 5.9,
+   "rain": 7.0,
    "weather": "阴转小雨",
    "wind": "北风3-4级转微风",
    "uv": null,
-   "src": "中国天气网(CMA官方)；降水:ERA5再分析(Open-Meteo)"
+   "src": "中国天气网(CMA官方)；天气/风况:ERA5再分析(Open-Meteo)"
   },
   {
    "date": "2026-12-09",
@@ -5364,7 +5364,7 @@ window.AQI_DATA = {
    "tmin": -4.0,
    "rhmin": 7.0,
    "rain": null,
-   "weather": "多云转小雪",
+   "weather": "晴转小雪",
    "wind": "微风",
    "uv": null,
    "src": "中国天气网(CMA官方)"
@@ -5376,7 +5376,7 @@ window.AQI_DATA = {
    "tmin": 2.0,
    "rhmin": 27.0,
    "rain": null,
-   "weather": "小雨",
+   "weather": "小雨转阴",
    "wind": "微风",
    "uv": null,
    "src": "中国天气网(CMA官方)"
@@ -5385,8 +5385,7 @@ window.AQI_DATA = {
  "metSources": [
   "中国天气网(CMA官方)",
   "中国天气网(CMA官方)；天气/风况:ERA5再分析(Open-Meteo)",
-  "中国天气网(CMA官方)；降水/天气/风况:ERA5再分析(Open-Meteo)",
-  "中国天气网(CMA官方)；降水:ERA5再分析(Open-Meteo)"
+  "中国天气网(CMA官方)；降水/天气/风况:ERA5再分析(Open-Meteo)"
  ],
  "points": [
   {
@@ -16288,6 +16287,23 @@ window.AQI_DATA = {
   },
   {
    "date": "2026-12-09",
+   "city": "北京",
+   "hour": "08",
+   "temp": -8.2,
+   "rh": 48.0,
+   "winddir": "东风",
+   "windspeed": 1.3,
+   "pressure": null,
+   "vis": null,
+   "rain1h": null,
+   "rain24h": null,
+   "weather": "晴",
+   "uv": 0.1,
+   "obstime": "",
+   "src": "Open-Meteo模型(小时值)"
+  },
+  {
+   "date": "2026-12-09",
    "city": "南京",
    "hour": "02",
    "temp": 3.4,
@@ -16302,6 +16318,23 @@ window.AQI_DATA = {
    "uv": 0.0,
    "obstime": "20261209 01:55",
    "src": "中国天气网实况(CMA官方)；紫外线:Open-Meteo模型"
+  },
+  {
+   "date": "2026-12-09",
+   "city": "南京",
+   "hour": "08",
+   "temp": 3.2,
+   "rh": 80.0,
+   "winddir": "北风",
+   "windspeed": 10.8,
+   "pressure": null,
+   "vis": null,
+   "rain1h": null,
+   "rain24h": null,
+   "weather": "阴",
+   "uv": 0.1,
+   "obstime": "",
+   "src": "Open-Meteo模型(小时值)"
   }
  ],
  "pointSources": [
@@ -27050,6 +27083,74 @@ window.AQI_DATA = {
    "co": 0.5,
    "o3": 49.0,
    "obstime": "2026-12-08 20:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-09",
+   "city": "北京",
+   "hour": "02",
+   "aqi": 24.0,
+   "level": "优",
+   "color": "#00E400",
+   "primary": "—",
+   "pm25": 16.0,
+   "pm10": 24.0,
+   "so2": 3.0,
+   "no2": 35.0,
+   "co": 0.5,
+   "o3": 25.0,
+   "obstime": "2026-12-09 02:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-09",
+   "city": "北京",
+   "hour": "08",
+   "aqi": 26.0,
+   "level": "优",
+   "color": "#00E400",
+   "primary": "—",
+   "pm25": 16.0,
+   "pm10": 26.0,
+   "so2": 4.0,
+   "no2": 31.0,
+   "co": 0.7,
+   "o3": 26.0,
+   "obstime": "2026-12-09 08:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-09",
+   "city": "南京",
+   "hour": "02",
+   "aqi": 25.0,
+   "level": "优",
+   "color": "#00E400",
+   "primary": "—",
+   "pm25": 14.0,
+   "pm10": 25.0,
+   "so2": 5.0,
+   "no2": 11.0,
+   "co": 0.5,
+   "o3": 49.0,
+   "obstime": "2026-12-09 02:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-09",
+   "city": "南京",
+   "hour": "08",
+   "aqi": 31.0,
+   "level": "优",
+   "color": "#00E400",
+   "primary": "—",
+   "pm25": 18.0,
+   "pm10": 31.0,
+   "so2": 5.0,
+   "no2": 15.0,
+   "co": 0.5,
+   "o3": 44.0,
+   "obstime": "2026-12-09 08:00",
    "src": "cnEMC城市小时值(官方)"
   }
  ],
