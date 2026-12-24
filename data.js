@@ -1,6 +1,6 @@
 /* 由 render_dashboard.py 自动生成，勿手改 */
 window.AQI_DATA = {
- "generated": "2026-12-24 04:38",
+ "generated": "2026-12-24 09:24",
  "sources": [
   "cnEMC城市日报(官方)",
   "https://www.aqistudy.cn/historydata/daydata.php?city=北京&month=202609",
@@ -19111,6 +19111,23 @@ window.AQI_DATA = {
   },
   {
    "date": "2026-12-24",
+   "city": "北京",
+   "hour": "08",
+   "temp": -4.2,
+   "rh": 47.0,
+   "winddir": "东北风",
+   "windspeed": 5.8,
+   "pressure": null,
+   "vis": null,
+   "rain1h": null,
+   "rain24h": null,
+   "weather": "阴",
+   "uv": 0.0,
+   "obstime": "",
+   "src": "Open-Meteo模型(小时值)"
+  },
+  {
+   "date": "2026-12-24",
    "city": "南京",
    "hour": "02",
    "temp": 3.4,
@@ -19122,6 +19139,23 @@ window.AQI_DATA = {
    "rain1h": null,
    "rain24h": null,
    "weather": "多云",
+   "uv": 0.0,
+   "obstime": "",
+   "src": "Open-Meteo模型(小时值)"
+  },
+  {
+   "date": "2026-12-24",
+   "city": "南京",
+   "hour": "08",
+   "temp": 3.1,
+   "rh": 91.0,
+   "winddir": "北风",
+   "windspeed": 7.2,
+   "pressure": null,
+   "vis": null,
+   "rain1h": null,
+   "rain24h": null,
+   "weather": "阴",
    "uv": 0.0,
    "obstime": "",
    "src": "Open-Meteo模型(小时值)"
@@ -31900,6 +31934,23 @@ window.AQI_DATA = {
   },
   {
    "date": "2026-12-24",
+   "city": "北京",
+   "hour": "08",
+   "aqi": 28.0,
+   "level": "优",
+   "color": "#00E400",
+   "primary": "—",
+   "pm25": 16.0,
+   "pm10": 28.0,
+   "so2": 3.0,
+   "no2": 36.0,
+   "co": 0.5,
+   "o3": 34.0,
+   "obstime": "2026-12-24 08:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-24",
    "city": "南京",
    "hour": "02",
    "aqi": 163.0,
@@ -31913,6 +31964,23 @@ window.AQI_DATA = {
    "co": 0.9,
    "o3": 24.0,
    "obstime": "2026-12-24 02:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-24",
+   "city": "南京",
+   "hour": "08",
+   "aqi": 160.0,
+   "level": "中度污染",
+   "color": "#FF0000",
+   "primary": "细颗粒物(PM2.5)",
+   "pm25": 122.0,
+   "pm10": 144.0,
+   "so2": 7.0,
+   "no2": 49.0,
+   "co": 1.0,
+   "o3": 27.0,
+   "obstime": "2026-12-24 08:00",
    "src": "cnEMC城市小时值(官方)"
   }
  ],
