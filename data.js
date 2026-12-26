@@ -1,6 +1,6 @@
 /* 由 render_dashboard.py 自动生成，勿手改 */
 window.AQI_DATA = {
- "generated": "2026-12-26 09:06",
+ "generated": "2026-12-26 17:49",
  "sources": [
   "cnEMC城市日报(官方)",
   "https://www.aqistudy.cn/historydata/daydata.php?city=北京&month=202609",
@@ -19534,6 +19534,23 @@ window.AQI_DATA = {
   },
   {
    "date": "2026-12-26",
+   "city": "北京",
+   "hour": "14",
+   "temp": -2.9,
+   "rh": 19.0,
+   "winddir": "西北风",
+   "windspeed": 11.8,
+   "pressure": null,
+   "vis": null,
+   "rain1h": null,
+   "rain24h": null,
+   "weather": "晴",
+   "uv": 2.1,
+   "obstime": "",
+   "src": "Open-Meteo模型(小时值)"
+  },
+  {
+   "date": "2026-12-26",
    "city": "南京",
    "hour": "02",
    "temp": -1.0,
@@ -19563,6 +19580,23 @@ window.AQI_DATA = {
    "rain24h": null,
    "weather": "晴",
    "uv": 0.2,
+   "obstime": "",
+   "src": "Open-Meteo模型(小时值)"
+  },
+  {
+   "date": "2026-12-26",
+   "city": "南京",
+   "hour": "14",
+   "temp": 1.6,
+   "rh": 29.0,
+   "winddir": "西北风",
+   "windspeed": 12.3,
+   "pressure": null,
+   "vis": null,
+   "rain1h": null,
+   "rain24h": null,
+   "weather": "晴",
+   "uv": 2.9,
    "obstime": "",
    "src": "Open-Meteo模型(小时值)"
   }
@@ -32629,6 +32663,23 @@ window.AQI_DATA = {
   },
   {
    "date": "2026-12-26",
+   "city": "北京",
+   "hour": "14",
+   "aqi": 21.0,
+   "level": "优",
+   "color": "#00E400",
+   "primary": "—",
+   "pm25": 6.0,
+   "pm10": 18.0,
+   "so2": 3.0,
+   "no2": 5.0,
+   "co": 0.3,
+   "o3": 67.0,
+   "obstime": "2026-12-26 14:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-26",
    "city": "南京",
    "hour": "02",
    "aqi": 73.0,
@@ -32659,6 +32710,23 @@ window.AQI_DATA = {
    "co": 0.6,
    "o3": 29.0,
    "obstime": "2026-12-26 08:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-26",
+   "city": "南京",
+   "hour": "14",
+   "aqi": 55.0,
+   "level": "良",
+   "color": "#FFFF00",
+   "primary": "颗粒物(PM10)",
+   "pm25": 9.0,
+   "pm10": 56.0,
+   "so2": 7.0,
+   "no2": 12.0,
+   "co": 0.5,
+   "o3": 73.0,
+   "obstime": "2026-12-26 14:00",
    "src": "cnEMC城市小时值(官方)"
   }
  ],
