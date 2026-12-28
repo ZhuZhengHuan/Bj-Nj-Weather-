@@ -1,6 +1,6 @@
 /* 由 render_dashboard.py 自动生成，勿手改 */
 window.AQI_DATA = {
- "generated": "2026-12-28 08:59",
+ "generated": "2026-12-28 19:15",
  "sources": [
   "cnEMC城市日报(官方)",
   "https://www.aqistudy.cn/historydata/daydata.php?city=北京&month=202609",
@@ -6390,8 +6390,8 @@ window.AQI_DATA = {
    "tmin": -5.0,
    "rhmin": 10.0,
    "rain": null,
-   "weather": "晴",
-   "wind": "微风",
+   "weather": "多云转晴",
+   "wind": "西南风3-4级转微风",
    "uv": null,
    "src": "中国天气网(CMA官方)"
   },
@@ -6403,7 +6403,7 @@ window.AQI_DATA = {
    "rhmin": 17.0,
    "rain": null,
    "weather": "晴转多云",
-   "wind": "微风",
+   "wind": "东南风<3级转微风",
    "uv": null,
    "src": "中国天气网(CMA官方)"
   }
@@ -19914,6 +19914,23 @@ window.AQI_DATA = {
   },
   {
    "date": "2026-12-28",
+   "city": "北京",
+   "hour": "14",
+   "temp": 2.8,
+   "rh": 24.0,
+   "winddir": "南风",
+   "windspeed": 2.6,
+   "pressure": null,
+   "vis": null,
+   "rain1h": null,
+   "rain24h": null,
+   "weather": "晴",
+   "uv": 2.0,
+   "obstime": "",
+   "src": "Open-Meteo模型(小时值)"
+  },
+  {
+   "date": "2026-12-28",
    "city": "南京",
    "hour": "02",
    "temp": 0.1,
@@ -19945,6 +19962,23 @@ window.AQI_DATA = {
    "uv": 0.1,
    "obstime": "20261228 08:45",
    "src": "中国天气网实况(CMA官方)；紫外线:Open-Meteo模型"
+  },
+  {
+   "date": "2026-12-28",
+   "city": "南京",
+   "hour": "14",
+   "temp": 10.0,
+   "rh": 42.0,
+   "winddir": "西南风",
+   "windspeed": 8.4,
+   "pressure": null,
+   "vis": null,
+   "rain1h": null,
+   "rain24h": null,
+   "weather": "多云",
+   "uv": 2.9,
+   "obstime": "",
+   "src": "Open-Meteo模型(小时值)"
   }
  ],
  "pointSources": [
@@ -33281,6 +33315,23 @@ window.AQI_DATA = {
   },
   {
    "date": "2026-12-28",
+   "city": "北京",
+   "hour": "14",
+   "aqi": 34.0,
+   "level": "优",
+   "color": "#00E400",
+   "primary": "—",
+   "pm25": 14.0,
+   "pm10": 34.0,
+   "so2": 3.0,
+   "no2": 11.0,
+   "co": 0.4,
+   "o3": 67.0,
+   "obstime": "2026-12-28 14:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-28",
    "city": "南京",
    "hour": "02",
    "aqi": 48.0,
@@ -33311,6 +33362,23 @@ window.AQI_DATA = {
    "co": 0.8,
    "o3": 24.0,
    "obstime": "2026-12-28 08:00",
+   "src": "cnEMC城市小时值(官方)"
+  },
+  {
+   "date": "2026-12-28",
+   "city": "南京",
+   "hour": "14",
+   "aqi": 53.0,
+   "level": "良",
+   "color": "#FFFF00",
+   "primary": "颗粒物(PM10)",
+   "pm25": 27.0,
+   "pm10": 53.0,
+   "so2": 12.0,
+   "no2": 30.0,
+   "co": 0.9,
+   "o3": 72.0,
+   "obstime": "2026-12-28 14:00",
    "src": "cnEMC城市小时值(官方)"
   }
  ],
